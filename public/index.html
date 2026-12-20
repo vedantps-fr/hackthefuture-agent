@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AGENTFLOW GUARD — Policy-Verified Agentic Planner</title>
+  <style>
+    :root { --bg:#050a12; --panel:#0a1220; --border:#172742; --cyan:#22d3ee; --green:#10b981; --amber:#f59e0b; --rose:#f43f5e; --text:#f1f5f9; --muted:#94a3b8; }
+    * { box-sizing: border-box; }
+    body { margin:0; background:var(--bg); color:var(--text); font-family:system-ui,sans-serif; padding:24px; }
+    .wrap { max-width:980px; margin:0 auto; }
+    h1 { margin:0 0 4px; letter-spacing:0.12em; font-size:1.2rem; }
+    .sub { color:var(--cyan); font-family:monospace; font-size:0.78rem; margin:0 0 18px; }
+    .card { background:var(--panel); border:1px solid var(--border); border-radius:10px; padding:16px; margin-bottom:14px; }
+    input, select { background:var(--bg); color:var(--text); border:1px solid var(--border); border-radius:6px; padding:9px 12px; width:100%; font-family:monospace; }
+    .row { display:grid; grid-template-columns:1fr 180px auto; gap:10px; margin-bottom:12px; }
+    button { background:rgba(34,211,238,0.16); border:1px solid var(--cyan); color:#cffafe; padding:9px 16px; border-radius:6px; font-family:monospace; font-weight:700; cursor:pointer; }
+    pre { background:var(--bg); border:1px solid var(--border); border-radius:8px; padding:12px; color:#a5f3fc; overflow:auto; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>AGENTFLOW GUARD</h1>
+    <p class="sub">HACKTHEFUTURE · AGENTIC AI POLICY &amp; EXECUTION PLANNER</p>
+    <div class="card">
+      <div class="row">
+        <input id="goal" value="Build unit tests and deploy release to staging" />
+        <select id="policy"><option value="strict">Strict Policy</option><option value="permissive">Permissive</option></select>
+        <button id="run" type="button">▶ PLAN</button>
+      </div>
+      <pre id="out"></pre>
+    </div>
+  </div>
+  <script>
+    async function run() {
+      const res = await fetch("/api/plan", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ goal: document.getElementById("goal").value, policyMode: document.getElementById("policy").value })
+      });
+      document.getElementById("out").textContent = JSON.stringify(await res.json(), null, 2);
+    }
+    document.getElementById("run").addEventListener("click", run);
+    run();
+  </script>
+</body>
+</html>

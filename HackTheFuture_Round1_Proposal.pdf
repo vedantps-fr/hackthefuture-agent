@@ -1,0 +1,100 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1799 >>
+stream
+BT
+/F2 15 Tf
+1 0 0 1 48 750 Tm
+(HackTheFuture Hackathon - Round 1 Proposal \(Agentic AI Track\)) Tj
+/F1 10 Tf
+1 0 0 1 48 729 Tm
+(Team: Vedant Santaji \(Solo\) | Project: AgentFlow Guard) Tj
+/F1 10 Tf
+1 0 0 1 48 713 Tm
+() Tj
+/F2 12 Tf
+1 0 0 1 48 697 Tm
+(1. PROBLEM STATEMENT) Tj
+/F1 10 Tf
+1 0 0 1 48 679 Tm
+(Autonomous AI agents often fail in production because they either execute unsafe) Tj
+/F1 10 Tf
+1 0 0 1 48 663 Tm
+(actions without guardrails or get stuck without verifiable multi-step plans.) Tj
+/F1 10 Tf
+1 0 0 1 48 647 Tm
+() Tj
+/F2 12 Tf
+1 0 0 1 48 631 Tm
+(2. PROPOSED SOLUTION: AGENTFLOW GUARD) Tj
+/F1 10 Tf
+1 0 0 1 48 613 Tm
+(AgentFlow Guard is a policy-verified agentic orchestrator that decomposes goals into) Tj
+/F1 10 Tf
+1 0 0 1 48 597 Tm
+(four deterministic phases: DECOMPOSE -> EXECUTE -> VERIFY -> DELIVER.) Tj
+/F1 10 Tf
+1 0 0 1 48 581 Tm
+(- Blocks destructive or unauthorized goals at intake \(CRITICAL policy gate\).) Tj
+/F1 10 Tf
+1 0 0 1 48 565 Tm
+(- Enforces human-in-the-loop approval before external deploy/publish actions.) Tj
+/F1 10 Tf
+1 0 0 1 48 549 Tm
+(- Scans all outputs and staged diffs for leaked API keys or secrets.) Tj
+/F1 10 Tf
+1 0 0 1 48 533 Tm
+() Tj
+/F2 12 Tf
+1 0 0 1 48 517 Tm
+(3. ARCHITECTURE & TECH STACK) Tj
+/F1 10 Tf
+1 0 0 1 48 499 Tm
+(- Backend Engine: Zero-dependency Node.js \(POST /api/plan, GET /api/health\).) Tj
+/F1 10 Tf
+1 0 0 1 48 483 Tm
+(- Frontend HUD: Real-time planner & policy trace inspector.) Tj
+/F1 10 Tf
+1 0 0 1 48 467 Tm
+(- Verification: Automated node:test suite covering policy blocks and approval gates.) Tj
+/F1 10 Tf
+1 0 0 1 48 451 Tm
+() Tj
+/F2 12 Tf
+1 0 0 1 48 435 Tm
+(4. ROUND 2 ROADMAP \(DEC 27-30, 2026\)) Tj
+/F1 10 Tf
+1 0 0 1 48 417 Tm
+(- Live deployment on Vercel/Render + public GitHub release + end-to-end trace replay.) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000002102 00000 n 
+0000002172 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+2247
+%%EOF

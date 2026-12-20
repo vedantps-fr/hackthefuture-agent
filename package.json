@@ -1,0 +1,15 @@
+{
+  "name": "hackthefuture-agent",
+  "version": "1.0.0",
+  "description": "AgentFlow Guard — Autonomous Multi-Step Task & Policy Verifier (HackTheFuture Hackathon)",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test tests/agent.test.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "MIT"
+}
